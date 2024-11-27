@@ -3,45 +3,55 @@ Quiz data module containing questions organized by categories
 """
 
 QUIZ_DATA = {
-    "science": [
+    "python": [
         {
-            "question": "What is the chemical symbol for gold?",
-            "options": ["A) Go", "B) Gd", "C) Au", "D) Ag"],
+            "question": "Which of the following is used to define a function in Python?",
+            "options": ["A. function", "B. def", "C. define", "D. func"],
+            "correct_answer": "B"
+        },
+        {
+            "question": "What is the output of print(2 ** 3)?",
+            "options": ["A. 6", "B. 8", "C. 9", "D. 5"],
+            "correct_answer": "B"
+        },
+        {
+            "question": "Which data type is mutable in Python?",
+            "options": ["A. tuple", "B. string", "C. list", "D. int"],
+            "correct_answer": "C"
+        }
+    ],
+    "general_knowledge": [
+        {
+            "question": "What is the capital of France?",
+            "options": ["A. London", "B. Berlin", "C. Paris", "D. Madrid"],
             "correct_answer": "C"
         },
         {
             "question": "Which planet is known as the Red Planet?",
-            "options": ["A) Venus", "B) Mars", "C) Jupiter", "D) Saturn"],
+            "options": ["A. Venus", "B. Mars", "C. Jupiter", "D. Saturn"],
             "correct_answer": "B"
         },
         {
-            "question": "What is the hardest natural substance on Earth?",
-            "options": ["A) Gold", "B) Iron", "C) Diamond", "D) Platinum"],
+            "question": "Who painted the Mona Lisa?",
+            "options": ["A. Picasso", "B. Van Gogh", "C. Da Vinci", "D. Monet"],
             "correct_answer": "C"
         }
     ],
-    "history": [
+    "science": [
         {
-            "question": "In which year did World War II end?",
-            "options": ["A) 1944", "B) 1945", "C) 1946", "D) 1947"],
-            "correct_answer": "B"
+            "question": "What is H2O?",
+            "options": ["A. Oxygen", "B. Hydrogen", "C. Water", "D. Carbon dioxide"],
+            "correct_answer": "C"
         },
         {
-            "question": "Who was the first president of the United States?",
-            "options": ["A) Thomas Jefferson", "B) John Adams", "C) George Washington", "D) Abraham Lincoln"],
+            "question": "Which gas do plants absorb from the atmosphere?",
+            "options": ["A. Oxygen", "B. Nitrogen", "C. Carbon dioxide", "D. Hydrogen"],
             "correct_answer": "C"
-        }
-    ],
-    "geography": [
-        {
-            "question": "What is the largest ocean on Earth?",
-            "options": ["A) Atlantic Ocean", "B) Indian Ocean", "C) Arctic Ocean", "D) Pacific Ocean"],
-            "correct_answer": "D"
         },
         {
-            "question": "Which country has the largest population in the world?",
-            "options": ["A) India", "B) United States", "C) China", "D) Indonesia"],
-            "correct_answer": "C"
+            "question": "What is the atomic number of Carbon?",
+            "options": ["A. 6", "B. 12", "C. 14", "D. 8"],
+            "correct_answer": "A"
         }
     ]
 }
