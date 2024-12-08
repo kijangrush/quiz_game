@@ -1,13 +1,13 @@
-## Multiple-Choice Quiz Game
+## Multiple Choice Quiz Game
 
 A simple Python-based multiple-choice quiz game with score tracking and different categories.
 
 ### Features
-- 🎯 Multiple categories (Science, History, Geography)
-- 📊 Score tracking and performance evaluation
+- 🎯 Multiple categories (Python, General Knowledge, Science)
+- 📊 Score tracking and percentage calculation
 - 🔀 Randomized question order
-- ♻️ Play multiple rounds
-- ✅ Input validation
+- 🎮 Interactive command-line interface
+- 🔄 Play multiple rounds
 
 ### How to Use
 
@@ -16,23 +16,26 @@ A simple Python-based multiple-choice quiz game with score tracking and differen
 
 2. **Running the Game**
    - Download all the Python files to the same directory
-   - Run the main script:
+   - Run the game using:
      ```bash
      python main.py
      ```
+   - Or alternatively:
+     ```bash
+     python quiz_game.py
+     ```
 
-3. **Game Flow**
-   - The game will display available categories
-   - Choose a category by entering the corresponding number
+3. **Game Instructions**
+   - Choose a category from the available options
    - Answer questions by typing A, B, C, or D
-   - After completing the quiz, you'll see your score and performance
+   - View your score and percentage at the end
    - Choose to play again or exit
 
-4. **Files Structure**
-   - `quiz_data.py` - Contains all questions and answers organized by categories
-   - `quiz_game.py` - Main game logic and quiz engine
-   - `main.py` - Entry point to run the game
-   - `requirements.txt` - Project dependencies (none required)
+4. **File Structure**
+   - `quiz_data.py` - Contains all quiz questions organized by categories
+   - `quiz_game.py` - Main game logic and QuizGame class
+   - `main.py` - Entry point with error handling
+   - `requirements.txt` - Dependency list (none required)
 
 ### Adding New Questions
 
@@ -42,7 +45,7 @@ To add more questions or categories, edit the `QUIZ_DATA` dictionary in `quiz_da
 "new_category": [
     {
         "question": "Your question here?",
-        "options": ["A) Option 1", "B) Option 2", "C) Option 3", "D) Option 4"],
+        "options": ["A. Option 1", "B. Option 2", "C. Option 3", "D. Option 4"],
         "correct_answer": "A"  # or B, C, D
     }
 ]
@@ -53,7 +56,8 @@ To add more questions or categories, edit the `QUIZ_DATA` dictionary in `quiz_da
 You can easily:
 - Add more categories and questions
 - Modify the scoring system
-- Change the performance messages
-- Add timers or difficulty levels
+- Change the difficulty levels
+- Add timers for each question
+- Implement user profiles
 
-Enjoy the quiz game! 🎮
+Enjoy playing! 🎮
